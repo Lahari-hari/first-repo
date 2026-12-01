@@ -1,17 +1,37 @@
-n = 25
+n = 2345678
+ecount = 0
+ocount = 0
+for dig in str(n):    
+    num = int(dig)
+    if num % 2 == 0:        
+        ecount += 1
+    else:
+        ocount += 1
+print("count of even", ecount)
+print("count of odd", ocount) 
 
-if n % 3 == 0:
-    print(n, "is divisible by 3")
-else:
-    print(n, "is not divisible by 3")
+max = 0
+for dig in str(n):    
+    num = int(dig)    
+    if max <= num:
+        max =num
+print("large",max)
 
-if n % 5 == 0:
-    print(n, "is divisible by 5")
-else:
-    print(n, "is not divisible by 5")
+min = 0 
+for dig in str(n):    
+    num = int(dig)    
+    if min >= num:
+        min =num
+      
+print("small",min)
 
-n = 456
-add = 0
-for i in str(n):
-    add = add + int(i)
-print(add)
+mul = 1
+for dig in str(n):    
+    num = int(dig)
+    mul = mul * num
+
+print("multiple",mul) 
+    
+
+      
+    
